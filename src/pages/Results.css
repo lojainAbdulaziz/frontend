@@ -1,0 +1,155 @@
+.results-content {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.results-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.results-subtitle {
+  text-align: center;
+  color: #6b7280;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: white;
+  color: #6b7280;
+  border: 2px solid #e5e7eb;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Cairo', sans-serif;
+}
+
+.filter-btn:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  color: white;
+  border-color: #6366f1;
+}
+
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.message-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.sender-name {
+  font-weight: 700;
+  color: #1f2937;
+  font-size: 16px;
+}
+
+.message-label {
+  padding: 6px 15px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.message-text {
+  color: #374151;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.message-reason {
+  color: #6b7280;
+  font-size: 13px;
+  font-style: italic;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 20px;
+  color: #9ca3af;
+  font-size: 18px;
+  background: white;
+  border-radius: 15px;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 24px;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .results-header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  
+  .header-buttons {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+  
+  .btn-stats,
+  .btn-back {
+    width: 100%;
+  }
+  
+  .results-title {
+    font-size: 28px;
+  }
+  
+  .message-card {
+    padding: 20px;
+  }
+  
+  .message-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
